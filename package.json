@@ -1,0 +1,21 @@
+{
+  "name": "hubmail",
+  "module": "index.ts",
+  "version": "1.0.3",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "start": "bun index.ts",
+    "typecheck": "tsc",
+    "build": "bun build ./index.ts --outfile=dist/index.js --minify --target=bun",
+    "push": "bun run build && bun publish"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
